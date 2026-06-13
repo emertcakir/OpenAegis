@@ -98,6 +98,13 @@ Examples:
 
 ## System Architecture
 
+![System Architecture](images/openaeigis_system_architecture.png)
+![System Architecture](images/openaeigis_decision_voting_architecture.png)
+![System Architecture](images/openaeigis_safety_fault_management.png)
+![System Architecture](images/openaeigis_hardware_power_architecture.png)
+![System Architecture](images/openaeigis_software_architecture.png)
+
+
 OpenAegis is composed of six primary computing nodes:
 
 | Module                 | Function                 |
